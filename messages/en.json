@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "title": "Orlanda Engineering — Facade Design & Building Envelope Solutions",
+    "description": "International design and engineering company specializing in building envelope design, 3D laser scanning, and value engineering."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "projects": "Projects",
+    "consulting": "Consulting",
+    "contact": "Contact",
+    "getConsultation": "Get a Consultation"
+  },
+  "hero": {
+    "label": "Engineering Company",
+    "title": "Orlanda Engineering",
+    "subtitle": "Consulting & Management",
+    "description": "Facade design. Creating a new architectural appearance for buildings.",
+    "services": "Envelope Designing & Facades Engineering",
+    "serviceList": ["Glass-aluminum & Metal structures design", "Various claddings: HPL, Aluminum, and ACP"],
+    "cta": "Explore Our Work"
+  },
+  "stats": {
+    "projects": "500+",
+    "projectsLabel": "Projects Completed",
+    "countries": "5",
+    "countriesLabel": "Partner Countries",
+    "professionals": "30+",
+    "professionalsLabel": "Engineers & Designers",
+    "years": "6+",
+    "yearsLabel": "Years of Experience"
+  },
+  "about": {
+    "sectionLabel": "About Us",
+    "title": "Building a Sustainable Tomorrow, Starting Today",
+    "description": "Orlanda Engineering OU is an international design and engineering company, operating since 2018 and incorporated in Estonia. The company specializes in building envelope design and engineering, precise measurements, advanced 3D laser scanning, point cloud processing and analysis, top-level supervision, and Value Engineering for developers.",
+    "descriptionFull": "The company provides services both to developers and contractors, as well as to facade execution companies, specializing in dry-hung cladding systems and curtain wall systems. The firm currently employs 30 professionals, most of them engineers and designers specializing in the building envelope sector. At any given time, the company is actively involved in approximately 100 projects across Israel, Ireland, Poland, and Estonia.",
+    "mission": "Mission",
+    "missionText": "To deliver high-precision, innovative, and economically efficient building envelope engineering solutions. Our work expertise transforms architectural concepts into fully feasible, accurate, and buildable systems across multiple countries, languages, and regulatory standards.",
+    "vision": "Vision",
+    "visionText": "Orlanda Engineering aspires to become a next-generation global engineering company that sets benchmarks in building envelope design by combining deep team expertise, technological excellence, automation, and intelligent design tools.",
+    "values": "Core Values",
+    "valuesList": [
+      {"title": "Clarity & Simplicity", "text": "We create precise and transparent solutions, turning complexity into clarity."},
+      {"title": "Respect for the Team", "text": "We value every professional and build a culture of trust and collaboration."},
+      {"title": "Continuous Growth", "text": "We continuously invest in learning and growth to achieve excellence."},
+      {"title": "Flexibility & Adaptability", "text": "We move fast, embrace change, and stay one step ahead."},
+      {"title": "Investing in Technology", "text": "We drive innovation and digital progress to shape the future of engineering."}
+    ],
+    "principles": "Our Principles",
+    "principlesList": [
+      {"title": "Persistency", "text": "We tirelessly pursue goals, delivering only meaningful results."},
+      {"title": "Quality", "text": "The primary criterion for outcomes."},
+      {"title": "Education & Development", "text": "Constantly evolving, striving for excellence."},
+      {"title": "Simplicity & Flexibility", "text": "Cutting-edge technologies and streamlined processes."}
+    ],
+    "team": "Our Team",
+    "teamMembers": [
+      {"name": "Lydia Bykovskikh", "tags": "Design, Leadership, Innovation, Management"},
+      {"name": "Nazar Kakeev", "tags": "Railing, Balustrade, Metal, Handrails"},
+      {"name": "Karash Nazarov", "tags": "Innovation, Facade, Cladding"},
+      {"name": "Victor Subbotin", "tags": "Pergola, Shading, Comfort"},
+      {"name": "Medina Rzayeva", "tags": "Development, Hiring, Culture"}
+    ]
+  },
+  "services": {
+    "sectionLabel": "Our Services",
+    "title": "What We Do",
+    "subtitle": "By combining technology, creativity, and ambitions, our team — designers, consultants, and experts — is ready to meet your expectations.",
+    "pillars": [
+      {
+        "title": "Facade Design Optimization",
+        "text": "We provide volume estimations, prepare working documentation, and develop preliminary facade designs. Our BOM calculations are based on materials optimization, ensuring cost-efficiency and precision."
+      },
+      {
+        "title": "Advanced 3D Scanning",
+        "text": "We utilize 3D scanning technology to capture the object accurately. This includes measurements, post-scanning measurements, and the preparation of production drawings along with comprehensive documentation."
+      },
+      {
+        "title": "Engineering Excellence",
+        "text": "Our expertise encompasses the engineering, design, and detailing of metal structures, ensuring robust and reliable construction solutions."
+      },
+      {
+        "title": "Installation Support",
+        "text": "We offer online assistance and technical supervision for installation teams, ensuring project and technical task compliance on-site."
+      },
+      {
+        "title": "Innovative CAD Solutions",
+        "text": "We are proficient in writing code and developing plugins for CAD software. These innovations save execution time, minimize errors, and reduce labor costs."
+      }
+    ],
+    "departments": "Departments",
+    "departmentsList": [
+      {
+        "id": "ventilated",
+        "title": "Ventilated Facades",
+        "description": "Designing ventilated facades is our expertise. We specialize in creating innovative designs of composite panels, aluminum panels, granite, fiber cement panels, and HPL.",
+        "items": ["Composite panels", "Fiber cement boards", "Aluminum panels", "HPL", "Granite"]
+      },
+      {
+        "id": "steel",
+        "title": "Steel Structures",
+        "description": "Experienced and qualified team of engineers specializes in creating individual and advanced designs for metal structures meeting highest standards of quality and safety.",
+        "items": ["Warehouses", "Farms", "Shelving systems", "Awnings", "Support beacons"]
+      },
+      {
+        "id": "aluminum",
+        "title": "Aluminum & Glass Structures",
+        "description": "We provide innovative, high-quality solutions for aluminum and glass structures, including stick facades and unitized curtain walls.",
+        "items": ["Stick facades", "Unitized curtain walls"]
+      },
+      {
+        "id": "railings",
+        "title": "Railings & Balustrades",
+        "description": "A variety of innovative solutions blending functionality with elegance for your building projects.",
+        "items": ["Aluminum balustrades", "Custom railing systems", "Glass-aluminum partitions", "Cantilevered glass railings"]
+      },
+      {
+        "id": "reverse",
+        "title": "Reverse Engineering",
+        "description": "High-accuracy field measurements, 3D laser scanning, reverse design, 3D modeling, detailing and production documentation.",
+        "items": ["3D Laser Scanning", "Reverse Design", "3D Modeling (CAD/BIM)", "Production Documentation"]
+      },
+      {
+        "id": "smart",
+        "title": "Smart Engineering",
+        "description": "A fully developed digital ecosystem with automated design processes, proprietary CAD scripts, standardized libraries, and BIM as a mandatory tool.",
+        "items": ["Automated design", "CAD scripts & plugins", "BIM coordination", "Digital project management"]
+      }
+    ]
+  },
+  "projects": {
+    "sectionLabel": "Portfolio",
+    "title": "Practical Implementations",
+    "subtitle": "Throughout our existence, we have diligently worked on various projects, contributing our professionalism, creativity, and energy to each of them.",
+    "filterAll": "All",
+    "filterVentilated": "Ventilated Facades",
+    "filterSteel": "Steel Structures",
+    "filterAluminum": "Aluminum & Glass",
+    "filterRailings": "Railings & Balustrades"
+  },
+  "consulting": {
+    "sectionLabel": "Consulting",
+    "title": "Consulting, Supervision & Management",
+    "description": "Orlanda Engineering provides high-level consulting, supervision, and technical management for building envelope projects — from early concept to execution and handover.",
+    "details": "We act as an independent engineering authority, ensuring architectural vision is translated into technically sound, buildable, and economically controlled facade systems.",
+    "servicesTitle": "How We Help",
+    "servicesList": [
+      "Value engineering & cost optimization",
+      "System selection & technical reviews",
+      "Coordination between disciplines",
+      "Risk mitigation at every stage",
+      "Technical supervision & design control",
+      "On-site or remote installation support"
+    ],
+    "disclaimer": "Orlanda Engineering does not replace or take responsibility for site management, construction management, or contractor obligations. Our role is to ensure what has been designed is implemented correctly."
+  },
+  "contact": {
+    "sectionLabel": "Contact",
+    "title": "Get in Touch",
+    "subtitle": "We're always ready to discuss your project and find the best solution.",
+    "offices": "Our Offices",
+    "estonia": "Estonia",
+    "estoniaAddress": "Kari 20-82, Tallinn, Harjumaa, 10315",
+    "estoniaPhone": "+372 5846 7011",
+    "turkmenistan": "Turkmenistan",
+    "turkmenistanAddress": "Bitarap 131, Ashgabat",
+    "turkmenistanPhone": "+993 65 814783",
+    "ireland": "Ireland",
+    "irelandPhone": "+353 1 254 9342",
+    "poland": "Poland",
+    "polandPhone": "+48 504 943 606",
+    "email": "info@orlanda.info",
+    "hours": "Mon–Fri: 9:00–18:00 (CET)",
+    "formTitle": "Send Us a Message",
+    "formName": "Your Name",
+    "formEmail": "Email",
+    "formPhone": "Phone",
+    "formMessage": "Message",
+    "formSubmit": "Send Message",
+    "joinTeam": "Join Our Team",
+    "joinTeamText": "We're always looking for talented engineers and designers."
+  },
+  "footer": {
+    "copyright": "© 2023 Orlanda Engineering",
+    "privacy": "Privacy Policy",
+    "departments": "Departments",
+    "siteMap": "Site Map",
+    "contacts": "Contacts"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "viewAll": "View All",
+    "backToTop": "Back to Top"
+  }
+}
